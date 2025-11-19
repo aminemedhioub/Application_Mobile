@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">projet</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <!-- Lorem ipsum -->
+    <string name="lorem_ipsum">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
+        volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
+        dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
+        litora torquent per conubia nostra, per inceptos himenaeos. Suspendisse blandit eleifend
+        diam, vel rutrum tellus vulputate quis. Aliquam eget libero aliquet, imperdiet nisl a,
+        ornare ex. Sed rhoncus est ut libero porta lobortis. Fusce in dictum tellus.
+    </string>
+
+    <!-- Game -->
+    <string name="title_game">Jeu X-O</string>
+    <string name="player_x">Joueur X</string>
+    <string name="player_o">Joueur O</string>
+    <string name="num_games">Nombre de parties</string>
+    <string name="play">Jouer</string>
+    <string name="rules">Règles</string>
+    <string name="load_scores">Charger tournoi sauvegardé</string>
+
+    <!-- Alerts -->
+    <string name="alert_ok">ok</string>
+    <string name="alert_gagne">a gagné !</string>
+    <string name="alert_rules_title">Principe du jeu</string>
+    <string name="alert_rules_message">
+        Le X-O se joue à deux joueurs sur une grille 3x3.
+        Chaque joueur place son symbole (X ou O).
+        Le premier qui aligne 3 symboles gagne.
+        Si toutes les cases sont remplies sans gagnant => partie nulle.
+        Dans le tournoi, plusieurs parties se succèdent et les scores sont cumulés.
+    </string>
+    <string name="alert_no_tournament">Aucun tournoi sauvegardé</string>
+    <string name="alert_save_error">Erreur lecture/écriture fichier</string>
+    <string name="alert_last_tournament_title">Dernier tournoi sauvegardé</string>
+    <string name="alert_abort_title">Annuler la partie</string>
+    <string name="alert_abort_message">Voulez-vous vraiment quitter la partie en cours ?</string>
+    <string name="alert_yes">Oui</string>
+    <string name="alert_no">Non</string>
+    <string name="alert_tournament_saved">Tournoi sauvegardé</string>
+
+    <!-- Score -->
+    <string name="score_x_label">Score X:</string>
+    <string name="score_o_label">Score O:</string>
+    <string name="score_draws_label">Nuls:</string>
+    <string name="text_partie">Partie 1 / 5</string>
+    <string name="reset_current">Réinitialiser cette partie</string>
+    <string name="abort_tournament">Annuler le tournoi</string>
+</resources>

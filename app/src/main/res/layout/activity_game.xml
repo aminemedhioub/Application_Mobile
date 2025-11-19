@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fillViewport="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F6FA">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Partie en cours -->
+        <TextView
+            android:id="@+id/textPartie"
+            android:text="@string/text_partie"
+            android:textSize="20sp"
+            android:textColor="#1E1E2D"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Scoreboard -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:text="@string/score_x_label"
+                android:textColor="#4A6CF7"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/scoreX"
+                android:text="0"
+                android:textColor="#1E1E2D"
+                android:textStyle="bold"
+                android:layout_marginEnd="24dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="@string/score_o_label"
+                android:textColor="#FF6B00"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/scoreO"
+                android:text="0"
+                android:textColor="#1E1E2D"
+                android:textStyle="bold"
+                android:layout_marginEnd="24dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="@string/score_draws_label"
+                android:textColor="#777777"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/scoreDraws"
+                android:text="0"
+                android:textColor="#1E1E2D"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Grille 3x3 -->
+        <GridLayout
+            android:id="@+id/grid"
+            android:rowCount="3"
+            android:columnCount="3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <Button android:id="@+id/button0" style="@style/GridButton" android:tag="0"/>
+            <Button android:id="@+id/button1" style="@style/GridButton" android:tag="1"/>
+            <Button android:id="@+id/button2" style="@style/GridButton" android:tag="2"/>
+            <Button android:id="@+id/button3" style="@style/GridButton" android:tag="3"/>
+            <Button android:id="@+id/button4" style="@style/GridButton" android:tag="4"/>
+            <Button android:id="@+id/button5" style="@style/GridButton" android:tag="5"/>
+            <Button android:id="@+id/button6" style="@style/GridButton" android:tag="6"/>
+            <Button android:id="@+id/button7" style="@style/GridButton" android:tag="7"/>
+            <Button android:id="@+id/button8" style="@style/GridButton" android:tag="8"/>
+        </GridLayout>
+
+
+        <!-- Boutons Reset / Abort --><Button
+        android:id="@+id/buttonResetCurrent"
+        android:text="@string/reset_current"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#A0A0A0"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"
+        android:padding="12dp"
+        android:background="@drawable/rounded_button"/>
+
+        <Button
+            android:id="@+id/buttonAbort"
+            android:text="@string/abort_tournament"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#505050"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:background="@drawable/rounded_button"/>
+
+
+    </LinearLayout>
+</ScrollView>

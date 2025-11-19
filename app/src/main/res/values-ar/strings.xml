@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">لعبة إكس-أو</string>
+    <string name="title_game">لعبة إكس-أو</string>
+    <string name="player_x">اللاعب X</string>
+    <string name="player_o">اللاعب O</string>
+    <string name="num_games">عدد الألعاب</string>
+    <string name="play">ابدأ اللعب</string>
+    <string name="rules">القوانين</string>
+    <string name="load_scores">تحميل آخر بطولة محفوظة</string>
+    <string name="alert_ok">ok</string>
+    <string name="alert_gagne">فاز!</string>
+    <string name="alert_rules_title">قوانين اللعبة</string>
+    <string name="alert_rules_message">
+        تُلعب لعبة إكس-أو بين لاعبين على شبكة 3x3.
+        يضع كل لاعب رمزه (X أو O).
+        أول من يصطف ثلاثة رموز يفوز.
+        إذا تم ملء كل الخانات بدون فائز => تعادل.
+        في البطولة، يتم لعب عدة جولات ويتم جمع النقاط.
+    </string>
+    <string name="alert_no_tournament">لا توجد بطولة محفوظة</string>
+    <string name="alert_save_error">خطأ في قراءة/كتابة الملف</string>
+    <string name="alert_last_tournament_title">آخر بطولة محفوظة</string>
+    <string name="score_x_label">نقاط X:</string>
+    <string name="score_o_label">نقاط O:</string>
+    <string name="score_draws_label">تعادلات:</string>
+    <string name="text_partie">اللعبة 1 / 5</string>
+    <string name="alert_abort_title">إلغاء اللعبة</string>
+    <string name="alert_abort_message">هل تريد فعلاً الخروج من اللعبة الحالية؟</string>
+    <string name="alert_yes">نعم</string>
+    <string name="alert_no">لا</string>
+    <string name="alert_tournament_saved">تم حفظ البطولة</string>
+    <string name="reset_current">إعادة تعيين الجولة الحالية</string>
+    <string name="abort_tournament">إلغاء البطولة</string>
+</resources>
