@@ -1,80 +1,135 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:orientation="vertical"
-    android:padding="24dp"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fillViewport="true"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="#F5F6FA">
 
-    <TextView
-        android:text="@string/title_game"
-        android:textSize="22sp"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"/>
-
-    <Space android:layout_height="16dp" android:layout_width="match_parent"/>
-
-    <RadioGroup
-        android:id="@+id/radioGroupSymbol"
-        android:orientation="horizontal"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content">
-
-        <RadioButton
-            android:id="@+id/radioX"
-            android:text="@string/player_x"
-            android:checked="true"
-            android:minHeight="48dp"
-            android:minWidth="48dp"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
-
-        <RadioButton
-            android:id="@+id/radioO"
-            android:text="@string/player_o"
-            android:minHeight="48dp"
-            android:minWidth="48dp"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"/>
-    </RadioGroup>
-
-    <Space android:layout_height="12dp" android:layout_width="match_parent"/>
-
-    <TextView
-        android:text="@string/num_games"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"/>
-
-    <Spinner
-        android:id="@+id/spinnerNumGames"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content" />
-
-    <Space android:layout_height="24dp" android:layout_width="match_parent"/>
-
-    <Button
-        android:id="@+id/buttonPlay"
-        android:text="@string/play"
+    <LinearLayout
+        android:orientation="vertical"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:padding="16dp">
 
-    <Space android:layout_height="8dp" android:layout_width="match_parent"/>
+        <!-- Cadre principal -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/rounded_frame"
+            android:padding="24dp"
+            android:gravity="center">
 
-    <Button
-        android:id="@+id/buttonRules"
-        android:text="@string/rules"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
+            <!-- Titre -->
+            <TextView
+                android:id="@+id/titleGame"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/title_game"
+                android:textColor="#1E1E2D"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="@fonts/poppins_bold"/>
 
-    <Space android:layout_height="8dp" android:layout_width="match_parent"/>
+            <!-- Choix symbole -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/select_symbol"
+                android:textColor="#777777"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:fontFamily="@fonts/poppins"/>
 
-    <Button
-        android:id="@+id/buttonLoadSaved"
-        android:text="@string/load_scores"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
-    <Button
-        android:id="@+id/buttonChangeLanguage"
-        android:text="Changer la langue"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"/>
-</LinearLayout>
+            <RadioGroup
+                android:id="@+id/radioGroupSymbol"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <RadioButton
+                    android:id="@+id/radioX"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#4A6CF7"
+                    android:checked="true"
+                    android:text="@string/player_x"
+                    android:textColor="#1E1E2D"
+                    android:padding="8dp"
+                    android:fontFamily="@fonts/poppins"/>
+
+                <RadioButton
+                    android:id="@+id/radioO"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="#FF6B00"
+                    android:text="@string/player_o"
+                    android:textColor="#1E1E2D"
+                    android:padding="8dp"
+                    android:fontFamily="@fonts/poppins"/>
+            </RadioGroup>
+
+            <!-- Spinner nombre de parties -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/num_games"
+                android:textColor="#777777"
+                android:textSize="16sp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="8dp"
+                android:fontFamily="@fonts/poppins"/>
+
+            <Spinner
+                android:id="@+id/spinnerNumGames"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/spinner_modern"
+                android:padding="12dp"/>
+
+            <!-- Boutons -->
+            <Button
+                android:id="@+id/buttonPlay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/button_gray_selector"
+                android:text="@string/play"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"/>
+
+            <Button
+                android:id="@+id/buttonRules"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/button_gray_selector"
+                android:text="@string/rules"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"/>
+
+            <Button
+                android:id="@+id/buttonLoadSaved"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/button_gray_selector"
+                android:text="@string/load_scores"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"/>
+
+            <Button
+                android:id="@+id/buttonChangeLanguage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/button_gray_selector"
+                android:text="@string/change_language"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

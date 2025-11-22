@@ -46,7 +46,7 @@
     <string name="alert_yes">Oui</string>
     <string name="alert_no">Non</string>
     <string name="alert_tournament_saved">Tournoi sauvegardé</string>
-
+    <string name="select_symbol">Choisissez votre symbole</string>
     <!-- Score -->
     <string name="score_x_label">Score X:</string>
     <string name="score_o_label">Score O:</string>
@@ -54,4 +54,5 @@
     <string name="text_partie">Partie 1 / 5</string>
     <string name="reset_current">Réinitialiser cette partie</string>
     <string name="abort_tournament">Annuler le tournoi</string>
+    <string name="change_language">Changer la langue</string>
 </resources>

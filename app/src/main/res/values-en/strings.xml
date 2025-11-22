@@ -18,6 +18,8 @@
         If all cells are filled with no winner => draw.
         In the tournament, several games are played and scores are cumulative.
     </string>
+    <string name="change_language">Change Language</string>
+    <string name="select_symbol">Select your symbol</string>
     <string name="alert_no_tournament">No saved tournament</string>
     <string name="alert_save_error">File read/write error</string>
     <string name="alert_last_tournament_title">Last saved tournament</string>
