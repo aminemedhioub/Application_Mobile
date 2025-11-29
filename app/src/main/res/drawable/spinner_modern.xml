@@ -1,31 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<selector xmlns:android="http://schemas.android.com/apk/res/android">
-
-    <!-- État sélectionné -->
-    <item android:state_selected="true">
-        <shape android:shape="rectangle">
-            <solid android:color="#B0BEC5"/> <!-- gris sélectionné -->
-            <corners android:radius="8dp"/>
-            <stroke android:width="2dp" android:color="#78909C"/> <!-- contour gris foncé -->
-        </shape>
-    </item>
-
-    <!-- État pressé -->
-    <item android:state_pressed="true">
-        <shape android:shape="rectangle">
-            <solid android:color="#CFD8DC"/> <!-- gris clair pour pressé -->
-            <corners android:radius="8dp"/>
-            <stroke android:width="2dp" android:color="#B0BEC5"/> <!-- contour gris moyen -->
-        </shape>
-    </item>
-
-    <!-- État normal -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="#ECEFF1"/> <!-- fond gris très clair -->
-            <corners android:radius="8dp"/>
-            <stroke android:width="2dp" android:color="#B0BEC5"/> <!-- contour gris moyen -->
+            <solid android:color="#0F172A"/>
+            <corners android:radius="16dp"/>
+            <stroke android:width="2dp" android:color="#334155"/>
         </shape>
     </item>
-
-</selector>
+    <item android:right="16dp">
+        <bitmap android:src="@android:drawable/arrow_down_float"
+            android:gravity="center_vertical|right"
+            android:tint="#64748B"/>
+    </item>
+</layer-list>

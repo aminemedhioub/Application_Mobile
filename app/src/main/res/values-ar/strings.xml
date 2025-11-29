@@ -8,7 +8,7 @@
     <string name="play">ابدأ اللعب</string>
     <string name="rules">القوانين</string>
     <string name="load_scores">تحميل آخر بطولة محفوظة</string>
-    <string name="alert_ok">ok</string>
+    <string name="alert_ok">نعم</string>
     <string name="alert_gagne">فاز!</string>
     <string name="alert_rules_title">قوانين اللعبة</string>
     <string name="alert_rules_message">
@@ -34,4 +34,11 @@
     <string name="alert_tournament_saved">تم حفظ البطولة</string>
     <string name="reset_current">إعادة تعيين الجولة الحالية</string>
     <string name="abort_tournament">إلغاء البطولة</string>
+    <!-- Partie -->
+    <string name="partie_label">اللعبة 1 / 5</string>
+    <string name="alert_abort_Quitter">خروج</string>
+
+    <string name="score_initial">0</string>
+    <string name="winner">الفائز</string>
+
 </resources>

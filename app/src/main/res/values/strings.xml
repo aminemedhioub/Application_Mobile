@@ -43,6 +43,8 @@
     <string name="alert_last_tournament_title">Dernier tournoi sauvegardé</string>
     <string name="alert_abort_title">Annuler la partie</string>
     <string name="alert_abort_message">Voulez-vous vraiment quitter la partie en cours ?</string>
+    <string name="alert_abort_Quitter">Quitter</string>
+
     <string name="alert_yes">Oui</string>
     <string name="alert_no">Non</string>
     <string name="alert_tournament_saved">Tournoi sauvegardé</string>
@@ -50,9 +52,16 @@
     <!-- Score -->
     <string name="score_x_label">Score X:</string>
     <string name="score_o_label">Score O:</string>
-    <string name="score_draws_label">Nuls:</string>
+    <string name="score_draws_label">Nuls!</string>
     <string name="text_partie">Partie 1 / 5</string>
     <string name="reset_current">Réinitialiser cette partie</string>
     <string name="abort_tournament">Annuler le tournoi</string>
     <string name="change_language">Changer la langue</string>
+    <!-- Partie -->
+    <string name="partie_label">Partie 1 / 5</string>
+
+    <!-- Score initial -->
+    <string name="score_initial">0</string>
+    <string name="winner">Vainqueur</string>
+
 </resources>

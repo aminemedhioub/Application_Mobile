@@ -1,14 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Pressed -->
     <item android:state_pressed="true">
         <shape android:shape="rectangle">
-            <solid android:color="#B0B0B0"/>
+            <solid android:color="#2D5BFF"/> <!-- Bleu néon pressé -->
             <corners android:radius="16dp"/>
+            <stroke android:width="2dp" android:color="#4A7BFF"/>
         </shape>
     </item>
+    <!-- Normal -->
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="#808080"/>
+            <gradient
+                android:startColor="#1E293B"
+                android:endColor="#0F172A"
+                android:angle="135"/>
             <corners android:radius="16dp"/>
+            <stroke android:width="2dp" android:color="#334155"/>
         </shape>
     </item>
 </selector>

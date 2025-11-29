@@ -9,5 +9,13 @@
     <color name="button_special">#2196F3</color>
     <color name="text_primary">#212121</color>
     <color name="text_secondary">#757575</color>
+    <color name="victory_neon">#00E0FF</color> <!-- Cyan néon magnifique -->
+    <color name="dialog_bg">#0F172A</color>
+    <color name="dialog_surface">#1E293B</color>
+    <color name="dialog_border">#334155</color>
+    <color name="x_color">#4A6CF7</color>
+    <color name="o_color">#FF6B00</color>
+    <color name="draw_color">#94A3B8</color>
+    <color name="splash_background">#0F172A</color>
 
 </resources>

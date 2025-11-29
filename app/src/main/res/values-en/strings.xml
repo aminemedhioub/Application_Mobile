@@ -25,7 +25,7 @@
     <string name="alert_last_tournament_title">Last saved tournament</string>
     <string name="score_x_label">Score X:</string>
     <string name="score_o_label">Score O:</string>
-    <string name="score_draws_label">Draws:</string>
+    <string name="score_draws_label">Draws</string>
     <string name="text_partie">Game 1 / 5</string>
     <string name="alert_abort_title">Abort Game</string>
     <string name="alert_abort_message">Do you really want to quit the current game?</string>
@@ -34,4 +34,11 @@
     <string name="alert_tournament_saved">Tournament saved</string>
     <string name="reset_current">Reset current game</string>
     <string name="abort_tournament">Abort tournament</string>
+    <!-- Partie -->
+    <string name="partie_label">Partie 1 / 5</string>
+    <string name="winner">Winner</string>
+    <string name="alert_abort_Quitter">Quit</string>
+    <!-- Score initial -->
+    <string name="score_initial">0</string>
+
 </resources>

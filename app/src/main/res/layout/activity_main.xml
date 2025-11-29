@@ -3,23 +3,24 @@
     android:fillViewport="true"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F5F6FA">
+    android:background="#0F172A">
 
     <LinearLayout
         android:orientation="vertical"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:gravity="center"
-        android:padding="16dp">
+        android:padding="24dp">
 
-        <!-- Cadre principal -->
+        <!-- Cadre -->
         <LinearLayout
             android:orientation="vertical"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:background="@drawable/rounded_frame"
-            android:padding="24dp"
+            android:padding="25dp"
             android:gravity="center">
+
 
             <!-- Titre -->
             <TextView
@@ -27,22 +28,21 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/title_game"
-                android:textColor="#1E1E2D"
-                android:textSize="26sp"
+                android:textSize="28sp"
                 android:textStyle="bold"
-                android:layout_marginBottom="20dp"
-                android:fontFamily="@fonts/poppins_bold"/>
+                android:textColor="#E2E8F0"
+                android:layout_marginBottom="24dp" />
 
-            <!-- Choix symbole -->
+            <!-- Texte symboles -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/select_symbol"
-                android:textColor="#777777"
+                android:textColor="#94A3B8"
                 android:textSize="16sp"
-                android:layout_marginBottom="8dp"
-                android:fontFamily="@fonts/poppins"/>
+                android:layout_marginBottom="8dp"/>
 
+            <!-- Groupe X / O -->
             <RadioGroup
                 android:id="@+id/radioGroupSymbol"
                 android:layout_width="wrap_content"
@@ -54,82 +54,80 @@
                     android:id="@+id/radioX"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:text="@string/player_x"
+                    android:textColor="#4A6CF7"
                     android:buttonTint="#4A6CF7"
                     android:checked="true"
-                    android:text="@string/player_x"
-                    android:textColor="#1E1E2D"
-                    android:padding="8dp"
-                    android:fontFamily="@fonts/poppins"/>
+                    android:padding="12dp"/>
 
                 <RadioButton
                     android:id="@+id/radioO"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:buttonTint="#FF6B00"
                     android:text="@string/player_o"
-                    android:textColor="#1E1E2D"
-                    android:padding="8dp"
-                    android:fontFamily="@fonts/poppins"/>
+                    android:textColor="#FF6B00"
+                    android:buttonTint="#FF6B00"
+                    android:padding="12dp"/>
             </RadioGroup>
 
-            <!-- Spinner nombre de parties -->
+            <!-- Nombre de parties -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/num_games"
-                android:textColor="#777777"
+                android:textColor="#94A3B8"
                 android:textSize="16sp"
-                android:layout_marginTop="20dp"
-                android:layout_marginBottom="8dp"
-                android:fontFamily="@fonts/poppins"/>
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"/>
 
             <Spinner
                 android:id="@+id/spinnerNumGames"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:background="@drawable/spinner_modern"
-                android:padding="12dp"/>
+                android:padding="16dp"
+                android:layout_marginBottom="16dp"/>
 
-            <!-- Boutons -->
+
+            <!-- Bouton Jouer -->
             <Button
                 android:id="@+id/buttonPlay"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/button_gray_selector"
+                android:layout_height="56dp"
                 android:text="@string/play"
+                android:textSize="18sp"
+                android:textStyle="bold"
                 android:textColor="#FFFFFF"
-                android:textStyle="bold"/>
+                android:background="@drawable/rounded_button"/>
 
+            <!-- Autres boutons -->
             <Button
                 android:id="@+id/buttonRules"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:background="@drawable/button_gray_selector"
+                android:layout_height="56dp"
                 android:text="@string/rules"
-                android:textColor="#FFFFFF"
-                android:textStyle="bold"/>
+                android:textColor="#E2E8F0"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/button_gray_selector"/>
 
             <Button
                 android:id="@+id/buttonLoadSaved"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:background="@drawable/button_gray_selector"
+                android:layout_height="56dp"
                 android:text="@string/load_scores"
-                android:textColor="#FFFFFF"
-                android:textStyle="bold"/>
+                android:textColor="#E2E8F0"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/button_gray_selector"/>
 
             <Button
                 android:id="@+id/buttonChangeLanguage"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:background="@drawable/button_gray_selector"
+                android:layout_height="56dp"
                 android:text="@string/change_language"
-                android:textColor="#FFFFFF"
-                android:textStyle="bold"/>
+                android:textColor="#E2E8F0"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/button_gray_selector"/>
+
         </LinearLayout>
     </LinearLayout>
 </ScrollView>

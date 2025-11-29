@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/dialog_background"
+    android:gravity="center"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Titre"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/msg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Message"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:gravity="center" />
+
+    <!-- Boutons plus petits mais toujours accessibles (48dp de haut) -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="28dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <!-- Bouton "Non" -->
+        <Button
+            android:id="@+id/btn_negative"
+            android:layout_width="100dp"
+        android:layout_height="48dp"
+        android:minWidth="100dp"
+        android:minHeight="48dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/btn_ok_selector"
+        android:text="@string/alert_no"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        style="?android:attr/buttonBarButtonStyle" />
+
+        <!-- Bouton "Sauvegarder le tournoi" -->
+        <Button
+            android:id="@+id/btn_positive"
+            android:layout_width="130dp"
+        android:layout_height="48dp"
+        android:minWidth="130dp"
+        android:minHeight="48dp"
+        android:background="@drawable/btn_ok_selector"
+        android:text="@string/alert_tournament_saved"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        style="?android:attr/buttonBarButtonStyle" />
+
+    </LinearLayout>
+</LinearLayout>
