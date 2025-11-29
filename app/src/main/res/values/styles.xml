@@ -21,8 +21,8 @@
         <item name="android:backgroundDimAmount">0.6</item>
         <item name="android:textColor">#FFFFFF</item>
     </style>
-    <style name="Theme.App.Splash" parent="Theme.AppCompat.Light.NoActionBar">
-        <item name="android:windowBackground">@color/splash_background</item>
+    <style name="Theme.App" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">#0F172A</item> <!-- Fond initial de l'app -->
     </style>
 
 </resources>
