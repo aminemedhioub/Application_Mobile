@@ -1,18 +1,17 @@
-<manifest package="com.example.projet"
-    xmlns:android="http://schemas.android.com/apk/res/android">
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.projet">
 
     <application
         android:allowBackup="true"
         android:label="X-O Tournoi"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"
-        android:theme="@style/Theme.App">
+        android:theme="@style/Theme.App.Splash">
 
-        <activity android:name=".GameActivity"/>
-
-        <!-- MainActivity comme activité principale -->
+        <!-- Splash Screen -->
         <activity
-            android:name=".MainActivity"
+            android:name=".SplashActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -20,5 +19,7 @@
             </intent-filter>
         </activity>
 
+        <activity android:name=".MainActivity"/>
+        <activity android:name=".GameActivity"/>
     </application>
 </manifest>
